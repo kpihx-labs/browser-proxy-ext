@@ -53,4 +53,4 @@ See [CONTRACT.md](CONTRACT.md) for the versioned JSON protocol, request authoriz
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+BUSL-1.1 (Change Date: 2030-12-29 → AGPL-3.0-only). See [LICENSE](LICENSE).

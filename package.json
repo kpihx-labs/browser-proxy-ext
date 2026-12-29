@@ -3,6 +3,7 @@
   "version": "0.3.0",
   "private": true,
   "type": "module",
+  "license": "BUSL-1.1",
   "scripts": {
     "build": "bun run scripts/build.ts",
     "test": "bun test",
